@@ -26,7 +26,7 @@
 | 🌌 **Fondos animados** | Escenas propias o cualquier video tuyo como fondo. Se pausan solas cuando no se ven. |
 | 🐱 **Mascotas** | Un gato, un perro, un gatito naranja o un conejo que caminan por tu pantalla. |
 | 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado. No hay que instalar nada en el teléfono. |
-| ⚡ **Pro o Ligero** | Pro tiene todas las animaciones. Ligero gasta menos batería, ideal para portátiles. |
+| ⚡ **Pro o Ligero** | Pro tiene todos los efectos. Ligero quita los más pesados y usa menos memoria, pensado para portátiles y PC modestos. |
 
 ### Fondos de pantalla
 
@@ -53,7 +53,7 @@ Puedes elegir una de las cinco escenas o poner cualquier video. El escritorio si
 3. Windows te pregunta si quieres permitir que la app haga cambios: dale a **Sí** (se instala en *Archivos de programa*).
 4. En el instalador:
    - Acepta los términos.
-   - Elige **Pro** (todas las animaciones) o **Ligero** (cuida la batería). Se puede cambiar después.
+   - Elige **Pro** (todas las animaciones) o **Ligero** (menos efectos y menos memoria). Se puede cambiar después.
    - Decide si quieres que arranque con Windows y si quieres un acceso directo en el escritorio.
    - Pulsa **Instalar** y espera unos segundos.
 5. ¡Listo! La isla aparece arriba de la pantalla. 🎉
@@ -62,7 +62,7 @@ Puedes elegir una de las cinco escenas o poner cualquier video. El escritorio si
 
 ### Primeros pasos
 
-- **Pasa el ratón por la isla** (arriba en el centro) para abrirla.
+- **Haz clic en la isla** (arriba en el centro) para abrirla.
 - **Ajustes:** clic derecho en la isla (o en el icono de Keso Dock junto al reloj de Windows) → **Configuración**.
 - **Fondo animado:** Ajustes → Fondo de pantalla → elige una escena o un video.
 - **Mascota:** Ajustes → Mascota.
@@ -93,10 +93,13 @@ También puedes buscarlas tú: **Ajustes → Acerca de → Buscar actualizacione
 ## Preguntas rápidas
 
 **¿Es seguro? ¿Por qué Windows lo avisa?**
-Windows avisa con cualquier programa que no esté firmado con un certificado de pago. Keso Dock no tiene virus ni publicidad, y no envía tus datos a ningún sitio. Lo único que consulta en internet es esta página, para saber si hay una versión nueva.
+Windows avisa con cualquier programa que no esté firmado con un certificado de pago. Keso Dock no tiene virus ni publicidad, y no pide cuenta.
+
+**¿Qué consulta en internet?**
+Por su cuenta, tres cosas: esta página, para saber si hay una versión nueva; [LRCLIB](https://lrclib.net), para buscar la letra de la canción (le envía el título, el artista y la duración; se apaga en Ajustes); y [Open‑Meteo](https://open-meteo.com), para el tiempo, solo si escribes tu ciudad.
 
 **¿Consume mucha batería?**
-En modo **Ligero** casi nada. Los fondos animados se pausan cuando tienes una ventana a pantalla completa.
+Depende de tu PC y de lo que tengas activado. El fondo animado se pausa solo cuando las ventanas tapan el escritorio. Si notas el PC lento, usa el modo **Ligero**.
 
 **Algo no funciona.**
 Escríbeme y lo miramos 🙂
