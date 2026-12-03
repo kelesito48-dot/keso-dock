@@ -17,16 +17,22 @@
 
 | | |
 |---|---|
-| 🎵 **Música** | La isla muestra lo que está sonando (Spotify, YouTube, lo que sea) con carátula y botones de pausa y siguiente. |
+| 🎵 **Música** | La isla y el dock muestran lo que está sonando, con botones de anterior, pausa y siguiente y dos volúmenes: el de la app y el del PC. Sin abrir nada: solo pasa el ratón. |
 | 📂 **Estante** | Arrastra cualquier archivo hacia la isla y se queda guardado ahí. Luego lo sacas y lo sueltas donde quieras. |
 | 📋 **Portapapeles y tareas** | Lo último que copiaste y tus tareas pendientes, a un toque. |
 | 📞 **Llamadas y avisos** | Las notificaciones importantes aparecen en la isla, sin tapar lo que estás haciendo. |
 | 🤖 **Agentes de IA** | Si usas Claude, Codex o Gemini, la isla te dice cuándo están trabajando y cuándo terminaron. |
-| 🧱 **Dock y widgets** | Un dock elegante abajo y widgets en el escritorio (reloj, calendario y más). |
+| 🧱 **Dock y widgets** | Un dock elegante abajo, con las ventanas agrupadas como en Mac o separadas como en Windows, y widgets en el escritorio (reloj, calendario y más). |
 | 🌌 **Fondos animados** | Escenas propias o cualquier video tuyo como fondo. Se pausan solas cuando no se ven. |
 | 🐱 **Mascotas** | Un gato, un perro, un gatito naranja o un conejo que caminan por tu pantalla. |
 | 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado. No hay que instalar nada en el teléfono. |
 | ⚡ **Pro o Ligero** | Pro tiene todos los efectos. Ligero quita los más pesados y usa menos memoria, pensado para portátiles y PC modestos. |
+
+### Música
+
+<img src="docs/musica.png" alt="La música en la isla y en el dock, y los nueve estilos de onda" width="100%">
+
+Nueve estilos de onda que se mueven con el sonido. Se cambian en Ajustes → Apariencia.
 
 ### Fondos de pantalla
 
@@ -62,7 +68,7 @@ Puedes elegir una de las cinco escenas o poner cualquier video. El escritorio si
 
 ### Primeros pasos
 
-- **Haz clic en la isla** (arriba en el centro) para abrirla.
+- **Haz clic en la isla** (arriba en el centro) para abrirla. Si suena música, al pasar el ratón salen los botones.
 - **Ajustes:** clic derecho en la isla (o en el icono de Keso Dock junto al reloj de Windows) → **Configuración**.
 - **Fondo animado:** Ajustes → Fondo de pantalla → elige una escena o un video.
 - **Mascota:** Ajustes → Mascota.
