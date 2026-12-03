@@ -24,7 +24,7 @@
 | 🤖 **Agentes de IA** | Si usas Claude, Codex o Gemini, la isla te dice cuándo están trabajando y cuándo terminaron. |
 | 🧱 **Dock y widgets** | Un dock elegante abajo, con las ventanas agrupadas como en Mac o separadas como en Windows, y widgets en el escritorio (reloj, calendario y más). |
 | 🌌 **Fondos animados** | Escenas propias o cualquier video tuyo como fondo. Se pausan solas cuando no se ven. |
-| 🐱 **Mascotas** | Un gato, un perro, un gatito naranja o un conejo que caminan por tu pantalla. |
+| 🐱 **Mascotas** | Un gato, un perro, un gatito naranja o un conejo que caminan por tu pantalla, o viven en la isla junto a la hora y a veces cruzan corriendo. |
 | 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado. No hay que instalar nada en el teléfono. |
 | ⚡ **Pro o Ligero** | Pro tiene todos los efectos. Ligero quita los más pesados y usa menos memoria, pensado para portátiles y PC modestos. |
 
@@ -64,7 +64,7 @@ Puedes elegir una de las cinco escenas o poner cualquier video. El escritorio si
    - Pulsa **Instalar** y espera unos segundos.
 5. ¡Listo! La isla aparece arriba de la pantalla. 🎉
 
-> **Para el trackpad del teléfono:** el móvil y el PC tienen que estar en el mismo Wi‑Fi. El instalador ya deja permitido el acceso en redes **privadas** (la de tu casa). Si tu Wi‑Fi está marcado como *público* y Windows pregunta por el firewall, dale a **Permitir**.
+> **Para el trackpad del teléfono:** el móvil y el PC tienen que estar en el mismo Wi‑Fi. El instalador ya deja permitido el acceso a los dispositivos de tu misma red. Si aun así no se abre la página, entra en Ajustes → Teléfono: si Windows la está bloqueando, verás un botón **Permitir**.
 
 ### Primeros pasos
 
