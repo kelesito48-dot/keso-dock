@@ -17,12 +17,12 @@
 
 | | |
 |---|---|
-| 🎵 **Música** | La isla y el dock muestran lo que está sonando, con botones de anterior, pausa y siguiente y dos volúmenes: el de la app y el del PC. Sin abrir nada: solo pasa el ratón. |
+| 🎵 **Música** | La isla y el dock muestran lo que está sonando, con botones de anterior, pausa y siguiente y dos volúmenes: el de la app y el del PC. Sin abrir nada: solo pasa el ratón. Los colores salen de la carátula que suena y la letra va sincronizada. |
 | 📂 **Estante** | Arrastra cualquier archivo hacia la isla y se queda guardado ahí. Luego lo sacas y lo sueltas donde quieras. |
-| 📋 **Portapapeles y tareas** | Lo último que copiaste y tus tareas pendientes, a un toque. |
+| 📋 **Portapapeles y tareas** | Lo último que copiaste y tus tareas pendientes, a un toque. Las tareas se ordenan arrastrándolas. |
 | 📞 **Llamadas y avisos** | Las notificaciones importantes aparecen en la isla, sin tapar lo que estás haciendo. |
 | 🤖 **Agentes de IA** | Si usas Claude, Codex o Gemini, la isla te dice cuándo están trabajando y cuándo terminaron. |
-| 🧱 **Dock y widgets** | Un dock elegante abajo, con las ventanas agrupadas como en Mac o separadas como en Windows, y widgets en el escritorio (reloj, calendario y más). |
+| 🧱 **Dock y widgets** | Un dock elegante abajo, del color que quieras, con las ventanas agrupadas como en Mac o separadas como en Windows, y widgets en el escritorio (reloj, calendario y más). Arrastra un archivo a una app del dock y se abre para que lo sueltes dentro. |
 | 🌌 **Fondos animados** | Escenas propias o cualquier video tuyo como fondo. Se pausan solas cuando no se ven. |
 | 🐱 **Mascotas** | Un gato, un perro, un gatito naranja o un conejo que caminan por tu pantalla, o viven en la isla junto a la hora y a veces cruzan corriendo. |
 | 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado. No hay que instalar nada en el teléfono. |
@@ -32,7 +32,15 @@
 
 <img src="docs/musica.png" alt="La música en la isla y en el dock, y los nueve estilos de onda" width="100%">
 
-Nueve estilos de onda que se mueven con el sonido. Se cambian en Ajustes → Apariencia.
+Nueve estilos de onda que se mueven con el sonido. Toman solos el color de la carátula que suena (o el que tú elijas), y de fondo puede ir la carátula difuminada, como en el reproductor del móvil. Todo se cambia en Ajustes → Apariencia → Música.
+
+### El dock, a tu gusto
+
+- **Color:** negro, grafito, beige, niebla, salvia, verde azulado, cobalto, rosa, burdeos o el tuyo. Con los colores claros, el texto y los iconos pasan a oscuro solos.
+- **Al pasar el cursor:** lupa (los iconos crecen), cristal líquido (el borde del dock se abomba como una gota) o foco (una luz suave sigue al puntero).
+- **Botón Inicio:** el logo de Windows, o tu propia imagen o GIF animado, cuadrado o alargado. El menú Inicio se abre a la izquierda, al centro o a la derecha.
+
+Todo en Ajustes → Barra de tareas.
 
 ### Fondos de pantalla
 
