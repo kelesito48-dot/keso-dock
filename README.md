@@ -25,7 +25,7 @@
 | 🧱 **Dock y widgets** | Un dock elegante abajo, del color que quieras, con las ventanas agrupadas como en Mac o separadas como en Windows, y widgets en el escritorio (reloj, calendario y más). Arrastra un archivo a una app del dock y se abre para que lo sueltes dentro. |
 | 🌌 **Fondos animados** | Escenas propias o cualquier video tuyo como fondo. Se pausan solas cuando no se ven. |
 | 🐱 **Mascotas** | Un gato, un perro, un gatito naranja o un conejo que caminan por tu pantalla, o viven en la isla junto a la hora y a veces cruzan corriendo. |
-| 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado. No hay que instalar nada en el teléfono. |
+| 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado, o para bloquear, reiniciar o apagar el PC. Lo puedes dejar en la pantalla de inicio como una app, sin instalar nada. |
 | ⚡ **Pro o Ligero** | Pro tiene todos los efectos. Ligero quita los más pesados y usa menos memoria, pensado para portátiles y PC modestos. |
 
 ### Música
@@ -37,7 +37,7 @@ Nueve estilos de onda que se mueven con el sonido. Toman solos el color de la ca
 ### El dock, a tu gusto
 
 - **Color:** negro, grafito, beige, niebla, salvia, verde azulado, cobalto, rosa, burdeos o el tuyo. Con los colores claros, el texto y los iconos pasan a oscuro solos.
-- **Al pasar el cursor:** lupa (los iconos crecen), cristal líquido (el borde del dock se abomba como una gota) o foco (una luz suave sigue al puntero).
+- **Al pasar el cursor:** lupa (los iconos crecen), cristal líquido (el borde del dock se abomba en una ola suave que sigue al cursor) o foco (una luz suave sigue al puntero).
 - **Botón Inicio:** el logo de Windows, o tu propia imagen o GIF animado, cuadrado o alargado. El menú Inicio se abre a la izquierda, al centro o a la derecha.
 
 Todo en Ajustes → Barra de tareas.
@@ -80,7 +80,7 @@ Puedes elegir una de las cinco escenas o poner cualquier video. El escritorio si
 - **Ajustes:** clic derecho en la isla (o en el icono de Keso Dock junto al reloj de Windows) → **Configuración**.
 - **Fondo animado:** Ajustes → Fondo de pantalla → elige una escena o un video.
 - **Mascota:** Ajustes → Mascota.
-- **Teléfono como trackpad:** Ajustes → Teléfono → escanea el código QR con la cámara del móvil.
+- **Teléfono como trackpad:** Ajustes → Teléfono → escanea el código QR con la cámara del móvil. En la página, toca **Añadir** para tenerlo en tu pantalla de inicio como una app (iPhone y Android).
 
 ---
 
