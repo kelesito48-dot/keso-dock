@@ -25,7 +25,7 @@
 | 🧱 **Dock y widgets** | Un dock elegante abajo, del color que quieras, con las ventanas agrupadas como en Mac o separadas como en Windows, y widgets en el escritorio (reloj, calendario y más). Arrastra un archivo a una app del dock y se abre para que lo sueltes dentro. |
 | 🌌 **Fondos animados** | Escenas propias o cualquier video tuyo como fondo. Se pausan solas cuando no se ven. |
 | 🐱 **Mascotas** | Un gato, un perro, un gatito naranja o un conejo que caminan por tu pantalla, o viven en la isla junto a la hora y a veces cruzan corriendo. |
-| 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado, o para bloquear, reiniciar o apagar el PC. Lo puedes dejar en la pantalla de inicio como una app, sin instalar nada. |
+| 📱 **Teléfono = trackpad** | Escaneas un código QR y usas el móvil como ratón y teclado, o para subir el brillo y el volumen, bloquear, reiniciar o apagar el PC. Lo puedes dejar en la pantalla de inicio como una app, sin instalar nada. |
 | ⚡ **Pro o Ligero** | Pro tiene todos los efectos. Ligero quita los más pesados y usa menos memoria, pensado para portátiles y PC modestos. |
 
 ### Música
